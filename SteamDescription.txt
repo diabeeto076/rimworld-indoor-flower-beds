@@ -1,0 +1,22 @@
+[h1]Indoor Flower Beds[/h1]
+Bring the garden indoors with beds made of wood, stone or metal. The finer the material, the more beautiful the bed.
+
+[h2]Shapes[/h2]
+[list]
+[*][b]Full bed:[/b] fills a tile. Matching beds side by side join into one big bed.
+[*][b]Half bed:[/b] a narrow bed along a wall
+[*][b]Long half bed:[/b] the same, two tiles long
+[*][b]Corner bed:[/b] a triangle that tucks into a corner
+[*][b]Small corner bed:[/b] closes the corner between two half beds
+[/list]
+Under Furniture, [b]right-click[/b] the Flower bed button to choose a shape.
+
+[h2]Plants[/h2]
+[list]
+[*][b]Flowers:[/b] daylilies and roses
+[*][b]Greenery:[/b] ferns, boxwood, snake plants, ivy, bird of paradise and monstera
+[/list]
+Green plants grow slowly and last much longer. All beds have 100% fertility, like a plant pot.
+
+[h2]Fight cabin fever[/h2]
+Colonists in a room with green plants get a mood buff: +2 from one full-grown bed, +4 from three, +6 from five. It lasts 12 hours after they leave. Flowers don't count.
