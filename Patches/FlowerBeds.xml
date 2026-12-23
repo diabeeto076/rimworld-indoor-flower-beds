@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/DesignationCategoryDef[defName="Furniture"]/specialDesignatorClasses</xpath>
+    <value>
+      <li>FlowerBeds.Designator_FlowerBeds</li>
+    </value>
+  </Operation>
+  <!-- Lets this mod inherit the game's flowers. -->
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Plant_Daylily"]</xpath>
+    <attribute>Name</attribute>
+    <value>FB_DaylilyBase</value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Plant_Rose"]</xpath>
+    <attribute>Name</attribute>
+    <value>FB_RoseBase</value>
+  </Operation>
+</Patch>
